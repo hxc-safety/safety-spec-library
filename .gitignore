@@ -31,3 +31,6 @@ output/
 *.jpg
 *.png
 *.gif
+
+# 脚本一律不入库：check_specs.py 等校验工具存放于仓库外部
+*.py
