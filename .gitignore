@@ -5,6 +5,7 @@
 
 # 仓库自身与说明文件
 !.gitignore
+!.gitattributes
 !README.md
 !*.pdf
 !*.md
